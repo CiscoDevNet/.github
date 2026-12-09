@@ -47,9 +47,9 @@
 
 # Latest Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Agent Experience: New features for you and your AI agent in developer docs](https://blogs.cisco.com/cisco-devnet/agent-experience-features/)
 - [Free Catalyst Switches. Real Ones.](https://blogs.cisco.com/cisco-devnet/devnet-sandbox-catalyst-9300-9200cx/)
 - [Vulnerability Management for the AI Era: How Cisco Live Protect Helps FSI Keep Critical Infrastructure Secure](https://blogs.cisco.com/cisco-devnet/vulnerability-management-for-the-ai-era-how-cisco-live-protect-helps-fsi-keep-critical-infrastructure-secure/)
 - [Cisco Validated Design for AI PODs](https://blogs.cisco.com/cisco-devnet/cisco-validated-design-for-ai-pods/)
 - [Cybersecurity Awareness Month: Video Recap](https://blogs.cisco.com/cisco-devnet/cybersecurity-awareness-month-video-recap/)
-- [Rain, Agents and Open Source: My Week at Web Summit Lisbon](https://blogs.cisco.com/cisco-devnet/web-summit-lisbon-open-source-ai-platform-engineering/)
 <!-- BLOG-POST-LIST:END -->
