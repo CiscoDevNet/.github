@@ -38,8 +38,8 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
-- [How to Improve Your AI Agents When Working with Cisco Solutions](https://www.youtube.com/watch?v=mmB1TOoPoc4)
 - [The role of AI in combination with NetBox Labs | Ep. 124](https://www.youtube.com/watch?v=N2EyM_xu330)
+- [How to Improve Your AI Agents When Working with Cisco Solutions](https://www.youtube.com/watch?v=mmB1TOoPoc4)
 - [Zero-Touch Provisioning of Cisco Micro Switches | Ep. 123](https://www.youtube.com/watch?v=h-1GjMN7-2k)
 - [DevNet Month of CVDs | Ep.4: Cisco Stack Automation by Quali and CVDs](https://www.youtube.com/watch?v=g0W40k_sdsg)
 - [Post-Quantum Cryptography in the Real World - Part 2 | Ep. 122](https://www.youtube.com/watch?v=KvxxdaTgzDU)
