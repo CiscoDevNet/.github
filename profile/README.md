@@ -47,9 +47,9 @@
 
 # Latest Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Closed Loop: Localize, Analyze, Prevent – Security Loop Series, Part 5](https://blogs.cisco.com/cisco-devnet/security-loop-closed-loop-part-5/)
+- [Fjords, Sagas and AI: AGNTCY at NDC AI 2026](https://blogs.cisco.com/cisco-devnet/fjords-sagas-and-ai-agntcy-at-ndc-ai-2026/)
 - [Agent Experience: New features for you and your AI agent in developer docs](https://blogs.cisco.com/cisco-devnet/agent-experience-features/)
 - [Free Catalyst Switches. Real Ones.](https://blogs.cisco.com/cisco-devnet/devnet-sandbox-catalyst-9300-9200cx/)
 - [Vulnerability Management for the AI Era: How Cisco Live Protect Helps FSI Keep Critical Infrastructure Secure](https://blogs.cisco.com/cisco-devnet/vulnerability-management-for-the-ai-era-how-cisco-live-protect-helps-fsi-keep-critical-infrastructure-secure/)
-- [Cisco Validated Design for AI PODs](https://blogs.cisco.com/cisco-devnet/cisco-validated-design-for-ai-pods/)
-- [Cybersecurity Awareness Month: Video Recap](https://blogs.cisco.com/cisco-devnet/cybersecurity-awareness-month-video-recap/)
 <!-- BLOG-POST-LIST:END -->
