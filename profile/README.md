@@ -38,11 +38,11 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [Claude Is My Superpower: Chris Beye of NetBox Labs | NetGru](https://www.youtube.com/shorts/4-XS890aBUU)
+- [Two Types of Companies: Why Securing NetBox Matters | NetGru](https://www.youtube.com/shorts/YqhnEitljYU)
+- [Put RADKit to Work for Your Agents | Ep. 125](https://www.youtube.com/watch?v=wRSNLZBRD-o)
+- [Fjords, Sagas and AI: AGNTCY at NDC AI 2026 🇳🇴❄️🤖 #ndcai #AGNTCY #opensource #ai #agenticai #cisco](https://www.youtube.com/shorts/sDvFCPdDgs8)
 - [The role of AI in combination with NetBox Labs | Ep. 124](https://www.youtube.com/watch?v=N2EyM_xu330)
-- [How to Improve Your AI Agents When Working with Cisco Solutions](https://www.youtube.com/watch?v=mmB1TOoPoc4)
-- [Zero-Touch Provisioning of Cisco Micro Switches | Ep. 123](https://www.youtube.com/watch?v=h-1GjMN7-2k)
-- [DevNet Month of CVDs | Ep.4: Cisco Stack Automation by Quali and CVDs](https://www.youtube.com/watch?v=g0W40k_sdsg)
-- [Post-Quantum Cryptography in the Real World - Part 2 | Ep. 122](https://www.youtube.com/watch?v=KvxxdaTgzDU)
 <!-- YOUTUBE:END -->
 
 # Latest Blog posts
