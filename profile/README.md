@@ -38,9 +38,9 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [Put RADKit to Work for Your Agents | Ep. 125](https://www.youtube.com/watch?v=wRSNLZBRD-o)
 - [Claude Is My Superpower: Chris Beye of NetBox Labs | NetGru](https://www.youtube.com/shorts/4-XS890aBUU)
 - [Two Types of Companies: Why Securing NetBox Matters | NetGru](https://www.youtube.com/shorts/YqhnEitljYU)
-- [Put RADKit to Work for Your Agents | Ep. 125](https://www.youtube.com/watch?v=wRSNLZBRD-o)
 - [Fjords, Sagas and AI: AGNTCY at NDC AI 2026 🇳🇴❄️🤖 #ndcai #AGNTCY #opensource #ai #agenticai #cisco](https://www.youtube.com/shorts/sDvFCPdDgs8)
 - [The role of AI in combination with NetBox Labs | Ep. 124](https://www.youtube.com/watch?v=N2EyM_xu330)
 <!-- YOUTUBE:END -->
