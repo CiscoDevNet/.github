@@ -38,11 +38,11 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
-- [Put RADKit to Work for Your Agents | Ep. 125](https://www.youtube.com/watch?v=wRSNLZBRD-o)
-- [Claude Is My Superpower: Chris Beye of NetBox Labs | NetGru](https://www.youtube.com/shorts/4-XS890aBUU)
-- [Two Types of Companies: Why Securing NetBox Matters | NetGru](https://www.youtube.com/shorts/YqhnEitljYU)
-- [Fjords, Sagas and AI: AGNTCY at NDC AI 2026 🇳🇴❄️🤖 #ndcai #AGNTCY #opensource #ai #agenticai #cisco](https://www.youtube.com/shorts/sDvFCPdDgs8)
-- [The role of AI in combination with NetBox Labs | Ep. 124](https://www.youtube.com/watch?v=N2EyM_xu330)
+- [An AI Agent Is Just a User: Same Access, Human Approves | NetGru](https://www.youtube.com/shorts/L1ZezSQshO4)
+- [NetBox Copilot Picked Cisco Blue, Then Waited for Approve | NetGru](https://www.youtube.com/shorts/VMPqW1LzUp4)
+- [The AI Buffet Is Ending? A Prediction from Chris Beye | NetGru](https://www.youtube.com/shorts/y8cVm4trGbI)
+- [20 AI Agents, One Write Gate: Human Approval | NetGru Ep. 124](https://www.youtube.com/shorts/f_XFON1TS7E)
+- [Don&#39;t Memorize Jinja2: Ask Copilot to Draft It | NetGru Ep. 124](https://www.youtube.com/shorts/uqtctNzaTv4)
 <!-- YOUTUBE:END -->
 
 # Latest Blog posts
