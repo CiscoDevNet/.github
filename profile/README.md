@@ -38,11 +38,11 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [We Tried to Hijack Our MCP Server | NetGru Ep. 125](https://www.youtube.com/shorts/6nO6Dr09enE)
+- [MCP Is Dead? Not Quite: Poncho&#39;s Verdict | NetGru Ep. 125](https://www.youtube.com/shorts/OtgRRTrFlOk)
+- [Prompts Ask Nicely. Python Doesn&#39;t Lie. | NetGru Ep. 125](https://www.youtube.com/shorts/8r1Zh5YsMBo)
 - [An AI Agent Is Just a User: Same Access, Human Approves | NetGru](https://www.youtube.com/shorts/L1ZezSQshO4)
 - [NetBox Copilot Picked Cisco Blue, Then Waited for Approve | NetGru](https://www.youtube.com/shorts/VMPqW1LzUp4)
-- [The AI Buffet Is Ending? A Prediction from Chris Beye | NetGru](https://www.youtube.com/shorts/y8cVm4trGbI)
-- [20 AI Agents, One Write Gate: Human Approval | NetGru Ep. 124](https://www.youtube.com/shorts/f_XFON1TS7E)
-- [Don&#39;t Memorize Jinja2: Ask Copilot to Draft It | NetGru Ep. 124](https://www.youtube.com/shorts/uqtctNzaTv4)
 <!-- YOUTUBE:END -->
 
 # Latest Blog posts
