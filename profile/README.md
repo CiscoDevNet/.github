@@ -38,11 +38,11 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
-- [We Tried to Hijack Our MCP Server | NetGru Ep. 125](https://www.youtube.com/shorts/6nO6Dr09enE)
-- [MCP Is Dead? Not Quite: Poncho&#39;s Verdict | NetGru Ep. 125](https://www.youtube.com/shorts/OtgRRTrFlOk)
-- [Prompts Ask Nicely. Python Doesn&#39;t Lie. | NetGru Ep. 125](https://www.youtube.com/shorts/8r1Zh5YsMBo)
-- [An AI Agent Is Just a User: Same Access, Human Approves | NetGru](https://www.youtube.com/shorts/L1ZezSQshO4)
-- [NetBox Copilot Picked Cisco Blue, Then Waited for Approve | NetGru](https://www.youtube.com/shorts/VMPqW1LzUp4)
+- [SLIM: Low-Latency Messaging for AI Agents on gRPC &lpar;AGNTCY&rpar; #Shorts](https://www.youtube.com/shorts/aZv3gFn0fPg)
+- [Dumber Model? Simpler Tools: RADKit MCP Simple Mode | NetGru Ep. 125](https://www.youtube.com/shorts/qE-06kY7n5c)
+- [Why AI Agents Need an Open Standard &lpar;AGNTCY&rpar; #Shorts](https://www.youtube.com/shorts/YExeBwNEASQ)
+- [Which MCP Server Are Your Agents Talking To? | NetGru Ep. 125](https://www.youtube.com/shorts/3wsWD3Jjq84)
+- [No Verified Badge, No Order: AGNTCY Agent Identity Demo #Shorts](https://www.youtube.com/shorts/YKF8LBrdE0Y)
 <!-- YOUTUBE:END -->
 
 # Latest Blog posts
