@@ -38,11 +38,11 @@
 
 # Latest YouTube Videos
 <!-- YOUTUBE:START -->
-- [SLIM: Low-Latency Messaging for AI Agents on gRPC &lpar;AGNTCY&rpar; #Shorts](https://www.youtube.com/shorts/aZv3gFn0fPg)
-- [Dumber Model? Simpler Tools: RADKit MCP Simple Mode | NetGru Ep. 125](https://www.youtube.com/shorts/qE-06kY7n5c)
-- [Why AI Agents Need an Open Standard &lpar;AGNTCY&rpar; #Shorts](https://www.youtube.com/shorts/YExeBwNEASQ)
-- [Which MCP Server Are Your Agents Talking To? | NetGru Ep. 125](https://www.youtube.com/shorts/3wsWD3Jjq84)
-- [No Verified Badge, No Order: AGNTCY Agent Identity Demo #Shorts](https://www.youtube.com/shorts/YKF8LBrdE0Y)
+- [AGNTCY Is Open Source. Go Try It on GitHub #Shorts](https://www.youtube.com/shorts/tOtHMu4qG_k)
+- [Disconnect &amp; Recharge for 2027 | Happy Holidays from NetGru 🎄](https://www.youtube.com/shorts/FcwUmW92Y1U)
+- [AGNTCY: From Cisco to the Linux Foundation #Shorts](https://www.youtube.com/shorts/R2Rx9vFGDFg)
+- [Does Cisco RADKit Need a License? | NetGru Ep. 125](https://www.youtube.com/shorts/Z--QHd1cOmM)
+- [OASF: A Standard Way to Describe an AI Agent &lpar;AGNTCY&rpar; #Shorts](https://www.youtube.com/shorts/rQP0m-jcV1Y)
 <!-- YOUTUBE:END -->
 
 # Latest Blog posts
